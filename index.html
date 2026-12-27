@@ -1,218 +1,1059 @@
+
 <!DOCTYPE html>
-<html lang="en" id="htmlTag">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — AruGo for iOS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for AruGo: TV remote for Google TV. Learn how AruGo handles local network access, voice search, advertising, and in-app purchases.">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy - AruGo</title>
+
   <style>
-    body { font-family: Arial, Helvetica, sans-serif; background: #f4f6f9; margin: 0; padding: 0; line-height: 1.6; color: #222; }
-    .container { max-width: 900px; margin: 40px auto; background: #fff; padding: 40px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
-    h1 { color: #222; margin-bottom: 5px; }
-    .last-updated { color: #777; margin-bottom: 24px; }
-    h2 { margin-top: 30px; color: #333; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 8px; }
-    .identity { background: #f4f6f9; border: 1px solid #e2e6ee; border-radius: 8px; padding: 16px 20px; margin: 0 0 28px; }
-    .identity p { margin: 0 0 10px; }
-    .identity table { width: 100%; border-collapse: collapse; }
-    .identity th, .identity td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid #e2e6ee; }
-    .identity th { width: 42%; color: #444; font-weight: 600; }
-    .lang-switch { margin: 0 0 20px; font-size: 14px; }
-    .lang-switch button { background: none; border: none; color: #0073e6; cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
-    footer { margin-top: 40px; font-size: 14px; color: #666; }
-    a { color: #0073e6; text-decoration: none; } a:hover { text-decoration: underline; }
-    @media (max-width: 600px) { .container { margin: 0; padding: 22px; border-radius: 0; } .identity th { width: 38%; } }
+    :root {
+      color-scheme: light;
+      --background: #f7f8fa;
+      --surface: #ffffff;
+      --text: #202938;
+      --muted: #596579;
+      --accent: #2563eb;
+      --border: #e1e6ed;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(20, 30, 50, 0.04);
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 36px);
+      line-height: 1.2;
+      letter-spacing: -0.7px;
+    }
+
+    h2 {
+      margin-top: 32px;
+      margin-bottom: 10px;
+      font-size: 21px;
+      line-height: 1.35;
+    }
+
+    p, li {
+      color: var(--text);
+    }
+
+    .subtitle, .meta, .muted {
+      color: var(--muted);
+    }
+
+    .meta {
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    ul {
+      padding-left: 24px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    .language-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 20px 0 24px;
+    }
+
+    .language-controls button {
+      min-height: 42px;
+      padding: 9px 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .language-controls button[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .notice {
+      margin: 20px 0;
+      padding: 14px 16px;
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      background: #f0f5ff;
+    }
+
+    .notice p {
+      margin: 0;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px 10px 28px;
+      }
+
+      .container {
+        padding: 20px 16px;
+        border-radius: 12px;
+      }
+
+      h2 {
+        margin-top: 26px;
+      }
+    }
   </style>
 </head>
+
 <body>
-<div class="container">
-  <div id="englishContent">
-    <p class="lang-switch">Language: English · <button type="button" onclick="showSpanish()">Español</button></p>
-    <h1>Privacy Policy for AruGo</h1>
-    <p class="last-updated">Last updated: December 26, 2026</p>
+  <main class="container">
+    <header>
+      <h1 id="page-title">Privacy Policy</h1>
+      <p class="subtitle" id="page-subtitle">
+        AruGo: TV remote for Google TV
+      </p>
+      <p class="meta">
+        <span id="effective-label">Effective date:</span>
+        <time datetime="2026-12-27">December 27, 2026</time>
+      </p>
+    </header>
 
-    <div class="identity">
-      <p>This privacy policy applies to the AruGo iOS app distributed through Apple's App Store:</p>
-      <table>
-        <tr><th>App name</th><td>AruGo</td></tr>
-        <tr><th>App Store developer name</th><td>Smart Remote Labs</td></tr>
-        <tr><th>Legal name of the developer</th><td>Thilina Sri Menikdiwela Hathurusinghege</td></tr>
-        <tr><th>Contact email</th><td><a href="mailto:arugo.app@gmail.com">arugo.app@gmail.com</a></td></tr>
-      </table>
-    </div>
+    <nav class="language-controls" aria-label="Language selection">
+      <button type="button" id="english-button"
+        aria-pressed="true" onclick="setLanguage('en')">
+        English
+      </button>
+      <button type="button" id="spanish-button"
+        aria-pressed="false" onclick="setLanguage('es')">
+        Español
+      </button>
+    </nav>
 
-    <p>Smart Remote Labs, operated by Thilina Sri Menikdiwela Hathurusinghege (“we,” “us,” or “our”), provides AruGo, an iOS app designed to let you control compatible Google TV and Android TV devices from your iPhone or iPad over your local Wi-Fi network (“the App”). This policy explains what information the App accesses, how it is used, and when it may be shared.</p>
+    <!-- ENGLISH PRIVACY POLICY -->
+    <article id="policy-en" lang="en">
+      <p>
+        Smart Remote Labs ("we," "us," or "our") provides AruGo: TV remote
+        for Google TV (the "App"). This Privacy Policy explains how
+        information may be accessed, processed, and shared when you use
+        the App on an Apple device.
+      </p>
 
-    <h2>1. Information the App accesses or stores</h2>
-    <ul>
-      <li><strong>No account required.</strong> The App does not require you to create an account or provide your name, email address, or phone number to use its remote-control functions. We do not operate our own user-account server.</li>
-      <li><strong>Local network and TV information.</strong> The App uses your local network to discover compatible TVs and communicate with the TV you select. This may involve accessing the TV's local IP address, device name, and connection or pairing information made available by the TV. Remote-control commands are sent from your device to your selected TV over the local network. We do not receive these commands through our own servers. iOS may ask you to grant Local Network access for these functions to work.</li>
-      <li><strong>Information saved on your device.</strong> The App may save settings and information needed to remember your preferences or previously selected TV. Such information is stored locally by the App and is not uploaded to our own servers. It may be removed by deleting the App or clearing its data where iOS provides that option. Device backup and restore behavior may depend on your Apple account and device settings.</li>
-      <li><strong>Advertising data.</strong> If advertising is enabled in the version you use, the free version may use Google AdMob to display banner and/or rewarded video ads. AdMob and Google may process information such as device identifiers, advertising identifiers where available and permitted, IP address, approximate location inferred from IP address, app interactions, diagnostics, and ad-related events. On iOS, access to the Identifier for Advertisers (IDFA) for tracking across other companies' apps and websites is subject to Apple's App Tracking Transparency permission requirements. The data processed may depend on your settings, consent choices, and the services used.</li>
-      <li><strong>Purchases.</strong> If you buy the optional Pro upgrade, the transaction is handled by Apple through the App Store and Apple's in-app purchase system (StoreKit). Apple processes the payment, and the App receives purchase or entitlement information needed to verify the purchase and unlock the applicable features. We do not receive or store your full payment-card details. Purchase availability and restoration are subject to Apple's account and App Store systems.</li>
-      <li><strong>Crash reports and diagnostics (Firebase Crashlytics).</strong> The App uses Firebase Crashlytics, a service provided by Google, to help us identify and fix crashes and other app stability problems. When a crash or supported error occurs, Crashlytics may process a crash stack trace, relevant app state, the time of the event, app version, device model and operating-system details, and app-instance or installation identifiers. Depending on the app configuration, diagnostic reports may also contain error messages or information that we deliberately attach to a report. We use these reports to troubleshoot and improve the App. Crash reports are sent to Google Firebase for processing and are available to us in the Firebase console. We do not intentionally include voice recordings, speech transcripts, TV remote commands, or passwords in Crashlytics reports.</li>
-      <li><strong>Microphone and voice search.</strong> If you choose the voice-search feature, iOS may ask for microphone permission so the App can capture your speech for that request. Depending on how voice search is implemented in the version you use, audio may be processed by Apple's speech-recognition services or another speech-recognition provider to convert speech into text. Processing may occur on your device or on the provider's servers, depending on the device, language, service availability, and settings. The recognized text is used to perform the voice-search action you requested. We do not operate our own speech-recognition server and do not intentionally store voice recordings. Please review Apple's and any applicable speech-recognition provider's privacy information for details about their processing.</li>
-    </ul>
+      <p>
+        AruGo is a third-party remote-control application. It is not
+        affiliated with, endorsed by, or officially associated with
+        Google or any television manufacturer.
+      </p>
 
-    <h2>2. How information is used</h2>
-    <ul>
-      <li>To discover compatible TVs on your local network and send the remote-control commands you choose.</li>
-      <li>To maintain connection or pairing functionality and remember app preferences on your device.</li>
-      <li>To display and measure advertising in versions where ads are enabled.</li>
-      <li>To verify an in-app purchase and provide the features included with that purchase.</li>
-      <li>To diagnose crashes and technical errors and improve app stability using Firebase Crashlytics.</li>
-      <li>To convert speech to text when you deliberately use the voice-search feature.</li>
-      <li>To maintain the security, reliability, and basic operation of the App and its third-party services.</li>
-    </ul>
-    <p>We do not sell your personal information.</p>
+      <h2>1. Information We Handle</h2>
 
-    <h2>3. Who information may be shared with</h2>
-    <p>We do not sell information to data brokers. Depending on the features enabled in the version you use, information may be processed by these service providers:</p>
-    <ul>
-      <li><strong>Google AdMob</strong> — to serve and measure ads, if advertising is enabled. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-      <li><strong>Apple / App Store</strong> — to distribute the App, process in-app purchases, and verify purchase entitlements. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
-      <li><strong>Google Firebase Crashlytics</strong> — to receive and analyze crash reports and diagnostic information so we can investigate errors and improve stability. <a href="https://firebase.google.com/support/privacy">Firebase privacy and security information</a></li>
-      <li><strong>Speech-recognition provider</strong> — to process speech and return recognized text when you use voice search. Depending on the implementation and your device settings, this may involve Apple or another provider. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
-    </ul>
-    <p>Your selected TV receives the remote-control commands sent by the App. This communication normally takes place over your local network; it is not routed through our own servers.</p>
+      <p>
+        The information involved in using the App depends on the features
+        you choose to use.
+      </p>
 
-    <h2>4. Permissions and network access</h2>
-    <ul>
-      <li><strong>Local Network access.</strong> Used to discover and communicate with compatible Google TV or Android TV devices on the same network. This access is used to control your selected TV, not to determine your precise physical location. You can manage this permission in iOS Settings.</li>
-      <li><strong>Microphone (voice search only).</strong> Used when you choose voice search so your spoken request can be captured. You can deny or revoke microphone permission in iOS Settings; voice search may then be unavailable.</li>
-      <li><strong>Speech Recognition (if requested by the App).</strong> If the implementation uses Apple's Speech framework, iOS may request permission to use speech recognition. You can manage this permission in iOS Settings. Denying it may disable voice search.</li>
-      <li><strong>Tracking permission (if applicable).</strong> If the App or its advertising SDK requests permission to track activity across other companies' apps and websites, iOS will present Apple's App Tracking Transparency prompt. You can change your choice in iOS Settings. Ads may still be displayed if you decline tracking.</li>
-      <li><strong>Internet access.</strong> Used by the App or its third-party services for functions such as loading ads, sending crash diagnostics, and validating purchases where applicable.</li>
-    </ul>
+      <ul>
+        <li>
+          <strong>Device and local network information.</strong>
+          To discover and communicate with compatible TVs or streaming
+          devices, the App uses your local network. This may involve
+          discovering devices, their network addresses, device names,
+          connection status, and information needed to establish or
+          maintain a connection.
+        </li>
 
-    <h2>5. Children</h2>
-    <p>The App is a general-purpose remote-control utility and is not directed to children under 13. We do not knowingly collect personal information directly from children. If you believe a child has provided personal information to us, contact us at the email below.</p>
+        <li>
+          <strong>Saved preferences and connection information.</strong>
+          The App may store information such as selected devices,
+          connection details, and user preferences locally on your
+          device to support the remote-control experience.
+        </li>
 
-    <h2>6. Your choices</h2>
-    <ul>
-      <li>You can manage or revoke Local Network, Microphone, Speech Recognition, and tracking permissions through iOS Settings. Some functions, such as TV discovery, connection, or voice search, may not work if relevant permissions are denied.</li>
-      <li>You can manage advertising-related choices through Apple's privacy settings and any consent or privacy options presented by the App or its advertising providers, where available.</li>
-      <li>You can delete the App to remove locally stored app data, subject to any data retained by iOS backups or other system features.</li>
-      <li>You can review eligible purchases and request restoration through the App's purchase-restore feature, where available, or manage purchase-related matters through Apple. Deleting the App does not itself cancel or refund a purchase.</li>
-    </ul>
+        <li>
+          <strong>Voice search.</strong>
+          If you choose to use voice search, the App processes your
+          spoken request using Apple's Speech framework and
+          <code>SFSpeechRecognizer</code>. Details are explained in
+          the "Microphone and Voice Search" section below.
+        </li>
 
-    <h2>7. Third-party services and links</h2>
-    <p>Apple's and Google's services are governed by their own terms and privacy policies. We encourage you to review those policies to understand how those services handle information. Speech-recognition behavior can vary by device, language, service, and settings; we cannot guarantee that speech audio is always processed only on your device.</p>
+        <li>
+          <strong>Advertising information.</strong>
+          The App uses Google AdMob to display advertisements. AdMob
+          and its related technologies may process information for
+          advertising delivery, ad measurement, fraud prevention, and
+          related purposes. Depending on the applicable configuration
+          and consent choices, this information may include advertising
+          identifiers, IP address, app interaction information, and
+          diagnostic or device information.
+        </li>
 
-    <h2>8. Changes to this policy</h2>
-    <p>We may update this policy as the App changes. The updated version will be posted on this page with a revised “Last updated” date. Please review this page periodically.</p>
+        <li>
+          <strong>Purchase information.</strong>
+          If you purchase an in-app product, Apple processes the
+          transaction through the App Store. The App may receive
+          transaction or entitlement information needed to recognize
+          your purchase and enable the corresponding features.
+          We do not receive your full payment card details through
+          the App.
+        </li>
+      </ul>
 
-    <h2>9. Contact</h2>
-    <p>
-      Smart Remote Labs<br>
-      Thilina Sri Menikdiwela Hathurusinghege<br>
-      App: AruGo for iOS<br>
-      Email: <a href="mailto:arugo.app@gmail.com">arugo.app@gmail.com</a>
-    </p>
-    <footer>© 2026 Smart Remote Labs. AruGo.</footer>
-  </div>
+      <h2>2. Local Network Access and TV Control</h2>
 
-  <div id="spanishContent" style="display:none;">
-    <p class="lang-switch">Idioma: <button type="button" onclick="showEnglish()">English</button> · Español</p>
-    <h1>Política de privacidad de AruGo</h1>
-    <p class="last-updated">Última actualización: 26 de diciembre de 2026</p>
+      <p>
+        AruGo needs local network access to discover compatible devices
+        and send remote-control commands. Your Apple device and the
+        TV or streaming device generally need to be connected to the
+        same local network for these functions to work.
+      </p>
 
-    <div class="identity">
-      <p>Esta política de privacidad corresponde a la aplicación AruGo para iOS distribuida a través de App Store de Apple:</p>
-      <table>
-        <tr><th>Nombre de la aplicación</th><td>AruGo</td></tr>
-        <tr><th>Nombre del desarrollador en App Store</th><td>Smart Remote Labs</td></tr>
-        <tr><th>Nombre legal del desarrollador</th><td>Thilina Sri Menikdiwela Hathurusinghege</td></tr>
-        <tr><th>Correo de contacto</th><td><a href="mailto:arugo.app@gmail.com">arugo.app@gmail.com</a></td></tr>
-      </table>
-    </div>
+      <p>
+        Information used to find, connect to, and control your selected
+        device is used to provide the App's functionality. Local network
+        communication is distinct from sending information to an
+        internet-based service.
+      </p>
 
-    <p>Smart Remote Labs, operado por Thilina Sri Menikdiwela Hathurusinghege (“nosotros”), ofrece AruGo, una aplicación para iOS diseñada para controlar dispositivos compatibles con Google TV y Android TV desde un iPhone o iPad mediante la red Wi-Fi local (“la Aplicación”). Esta política explica qué información utiliza la Aplicación, cómo se utiliza y cuándo puede compartirse.</p>
+      <p>
+        We do not operate a cloud service that is required to relay
+        ordinary remote-control commands. However, third-party services
+        used by the App, such as advertising or Apple's speech
+        recognition service, may process information as described
+        in this policy.
+      </p>
 
-    <h2>1. Información a la que accede la Aplicación o que guarda</h2>
-    <ul>
-      <li><strong>No se necesita una cuenta.</strong> La Aplicación no exige crear una cuenta ni proporcionar su nombre, correo electrónico o número de teléfono para usar las funciones de control remoto. No operamos un servidor propio de cuentas de usuario.</li>
-      <li><strong>Red local e información del televisor.</strong> La Aplicación utiliza la red local para detectar televisores compatibles y comunicarse con el televisor seleccionado. Esto puede incluir la dirección IP local, el nombre del dispositivo y la información de conexión o emparejamiento que proporcione el televisor. Los comandos se envían desde su dispositivo al televisor seleccionado por la red local. No recibimos esos comandos mediante servidores propios. iOS puede pedir permiso para acceder a la red local.</li>
-      <li><strong>Información guardada en el dispositivo.</strong> La Aplicación puede guardar ajustes e información necesaria para recordar preferencias o el televisor seleccionado anteriormente. Esta información se almacena localmente y no se carga en servidores propios. Puede eliminarse al borrar la Aplicación o sus datos cuando iOS ofrezca esa opción. Las copias de seguridad y la restauración pueden depender de su cuenta de Apple y de los ajustes del dispositivo.</li>
-      <li><strong>Datos publicitarios.</strong> Si la publicidad está habilitada en la versión que utiliza, la versión gratuita puede usar Google AdMob para mostrar anuncios de banner o videos recompensados. AdMob y Google pueden procesar información como identificadores del dispositivo, identificadores publicitarios cuando estén disponibles y permitidos, dirección IP, ubicación aproximada inferida de la IP, interacciones con la aplicación, diagnósticos y eventos relacionados con anuncios. En iOS, el acceso al identificador para anunciantes (IDFA) para realizar seguimiento entre aplicaciones y sitios web de otras empresas está sujeto al permiso de Transparencia en el Seguimiento de Aplicaciones de Apple. Los datos procesados pueden depender de sus ajustes, consentimiento y servicios utilizados.</li>
-      <li><strong>Compras.</strong> Si compra la mejora Pro opcional, Apple procesa la transacción mediante App Store y su sistema de compras dentro de la aplicación (StoreKit). Apple procesa el pago y la Aplicación recibe la información de compra o de derechos necesaria para verificarla y desbloquear las funciones correspondientes. No recibimos ni almacenamos los datos completos de su tarjeta de pago. La disponibilidad y restauración de compras dependen de los sistemas de Apple y de App Store.</li>
-      <li><strong>Informes de fallos y diagnósticos (Firebase Crashlytics).</strong> La Aplicación utiliza Firebase Crashlytics, un servicio de Google, para ayudarnos a identificar y corregir cierres inesperados y otros problemas de estabilidad. Cuando ocurre un fallo o error compatible, Crashlytics puede procesar una traza del fallo, el estado pertinente de la aplicación, la hora del evento, la versión de la aplicación, el modelo del dispositivo y datos del sistema operativo, así como identificadores de la instalación o de la instancia de la aplicación. Según la configuración, los informes también pueden contener mensajes de error o información que añadamos deliberadamente. Utilizamos estos informes para investigar problemas y mejorar la Aplicación. Los informes se envían a Google Firebase y podemos consultarlos en la consola de Firebase. No incluimos deliberadamente grabaciones de voz, transcripciones, comandos del control remoto del televisor ni contraseñas en los informes de Crashlytics.</li>
-      <li><strong>Micrófono y búsqueda por voz.</strong> Si elige la búsqueda por voz, iOS puede solicitar permiso para usar el micrófono y captar su voz para esa solicitud. Según la implementación de la versión que utilice, el audio puede ser procesado por los servicios de reconocimiento de voz de Apple u otro proveedor para convertirlo en texto. El procesamiento puede realizarse en el dispositivo o en servidores del proveedor, dependiendo del dispositivo, idioma, disponibilidad del servicio y ajustes. El texto reconocido se utiliza para realizar la búsqueda por voz solicitada. No operamos nuestro propio servidor de reconocimiento de voz ni almacenamos deliberadamente grabaciones de voz. Consulte la información de privacidad de Apple y de cualquier proveedor de reconocimiento de voz aplicable.</li>
-    </ul>
+      <h2>3. Microphone and Voice Search</h2>
 
-    <h2>2. Cómo se utiliza la información</h2>
-    <ul>
-      <li>Para detectar televisores compatibles en la red local y enviar los comandos de control que usted elija.</li>
-      <li>Para mantener las funciones de conexión o emparejamiento y recordar preferencias en el dispositivo.</li>
-      <li>Para mostrar y medir anuncios en las versiones en las que estén habilitados.</li>
-      <li>Para verificar compras dentro de la aplicación y proporcionar las funciones incluidas en la compra.</li>
-      <li>Para diagnosticar fallos y errores técnicos y mejorar la estabilidad mediante Firebase Crashlytics.</li>
-      <li>Para convertir voz en texto cuando utiliza deliberadamente la búsqueda por voz.</li>
-      <li>Para mantener la seguridad, fiabilidad y funcionamiento básico de la Aplicación y de los servicios de terceros.</li>
-    </ul>
-    <p>No vendemos su información personal.</p>
+      <p>
+        Voice search is optional. When you use this feature, the App
+        requests permission to access your microphone and Apple's
+        Speech Recognition service.
+      </p>
 
-    <h2>3. Con quién se puede compartir la información</h2>
-    <p>No vendemos información a intermediarios de datos. Según las funciones habilitadas en la versión que utilice, los siguientes proveedores pueden procesar información:</p>
-    <ul>
-      <li><strong>Google AdMob</strong> — para mostrar y medir anuncios, si la publicidad está habilitada. <a href="https://policies.google.com/privacy">Política de privacidad de Google</a></li>
-      <li><strong>Apple / App Store</strong> — para distribuir la Aplicación, procesar compras dentro de la aplicación y verificar los derechos de compra. <a href="https://www.apple.com/legal/privacy/">Política de privacidad de Apple</a></li>
-      <li><strong>Google Firebase Crashlytics</strong> — para recibir y analizar informes de fallos y datos de diagnóstico, con el fin de investigar errores y mejorar la estabilidad. <a href="https://firebase.google.com/support/privacy">Información de privacidad y seguridad de Firebase</a></li>
-      <li><strong>Proveedor de reconocimiento de voz</strong> — para procesar la voz y devolver el texto reconocido cuando utiliza la búsqueda por voz. Según la implementación y los ajustes del dispositivo, puede ser Apple u otro proveedor. <a href="https://www.apple.com/legal/privacy/">Política de privacidad de Apple</a></li>
-    </ul>
-    <p>El televisor seleccionado recibe los comandos enviados por la Aplicación. Normalmente, esta comunicación se realiza por la red local y no pasa por servidores propios.</p>
+      <p>
+        The App uses Apple's Speech framework and
+        <code>SFSpeechRecognizer</code> to convert your spoken request
+        into text. Depending on your device, language, service
+        availability, and settings, speech recognition may be processed
+        on your device or by Apple on its servers. The App does not
+        require on-device-only speech recognition and does not operate
+        its own speech-recognition server.
+      </p>
 
-    <h2>4. Permisos y acceso a la red</h2>
-    <ul>
-      <li><strong>Acceso a la red local.</strong> Se utiliza para detectar y comunicarse con dispositivos compatibles con Google TV o Android TV en la misma red. Este acceso sirve para controlar el televisor seleccionado, no para determinar su ubicación física precisa. Puede gestionar este permiso en los ajustes de iOS.</li>
-      <li><strong>Micrófono (solo búsqueda por voz).</strong> Se utiliza cuando elige la búsqueda por voz para captar su solicitud hablada. Puede denegar o revocar el permiso en los ajustes de iOS; la búsqueda por voz podría dejar de estar disponible.</li>
-      <li><strong>Reconocimiento de voz (si la Aplicación lo solicita).</strong> Si la implementación utiliza el framework Speech de Apple, iOS puede solicitar permiso para el reconocimiento de voz. Puede gestionar este permiso en los ajustes de iOS. Si lo deniega, la búsqueda por voz podría quedar deshabilitada.</li>
-      <li><strong>Permiso de seguimiento (si corresponde).</strong> Si la Aplicación o su SDK publicitario solicita permiso para realizar seguimiento entre aplicaciones y sitios web de otras empresas, iOS mostrará el aviso de Transparencia en el Seguimiento de Aplicaciones de Apple. Puede cambiar su elección en los ajustes de iOS. Es posible que siga viendo anuncios aunque rechace el seguimiento.</li>
-      <li><strong>Acceso a Internet.</strong> La Aplicación o sus servicios de terceros lo utilizan para funciones como cargar anuncios, enviar diagnósticos de fallos y validar compras cuando corresponda.</li>
-    </ul>
+      <p>
+        The recognized text is used to carry out the voice-search
+        action you requested. Apple's handling of speech and related
+        information is subject to Apple's own policies and practices.
+        For more information, review
+        <a href="https://www.apple.com/legal/privacy/"
+           target="_blank" rel="noopener noreferrer">
+          Apple's Privacy Policy
+        </a>
+        and the information provided by Apple when you grant
+        Speech Recognition permission.
+      </p>
 
-    <h2>5. Menores</h2>
-    <p>La Aplicación es una herramienta de control remoto de uso general y no está dirigida a menores de 13 años. No recopilamos deliberadamente información personal directamente de menores. Si cree que un menor nos ha proporcionado información personal, contáctenos mediante el correo indicado abajo.</p>
+      <p>
+        You can decline or revoke microphone and Speech Recognition
+        permissions in your device settings. If you do, voice search
+        may not be available, but other App features may continue
+        to work.
+      </p>
 
-    <h2>6. Sus opciones</h2>
-    <ul>
-      <li>Puede gestionar o revocar los permisos de Red local, Micrófono, Reconocimiento de voz y seguimiento desde los ajustes de iOS. Algunas funciones, como detectar o conectar el televisor o utilizar la búsqueda por voz, pueden no funcionar si se deniegan los permisos necesarios.</li>
-      <li>Puede gestionar las opciones relacionadas con la publicidad mediante los ajustes de privacidad de Apple y las opciones de consentimiento o privacidad que muestre la Aplicación o sus proveedores publicitarios, cuando estén disponibles.</li>
-      <li>Puede borrar la Aplicación para eliminar los datos guardados localmente, sujeto a los datos que puedan conservar las copias de seguridad de iOS u otras funciones del sistema.</li>
-      <li>Puede revisar las compras elegibles y solicitar su restauración mediante la función de restaurar compras de la Aplicación, cuando esté disponible, o gestionar asuntos relacionados con las compras a través de Apple. Borrar la Aplicación no cancela ni reembolsa por sí solo una compra.</li>
-    </ul>
+      <h2>4. Advertising and Tracking</h2>
 
-    <h2>7. Servicios y enlaces de terceros</h2>
-    <p>Los servicios de Apple y Google se rigen por sus propios términos y políticas de privacidad. Le recomendamos revisarlos para entender cómo gestionan la información. El funcionamiento del reconocimiento de voz puede variar según el dispositivo, idioma, servicio y ajustes; no podemos garantizar que el audio se procese siempre únicamente en su dispositivo.</p>
+      <p>
+        The App uses Google AdMob to display advertisements. Google
+        and its advertising partners may use information collected
+        through the advertising SDK to deliver ads, limit repeated
+        ads, measure ad performance, prevent fraud, and perform
+        related advertising operations.
+      </p>
 
-    <h2>8. Cambios en esta política</h2>
-    <p>Podemos actualizar esta política a medida que cambie la Aplicación. La versión actualizada se publicará en esta página con una nueva fecha de “Última actualización”. Revise esta página periódicamente.</p>
+      <p>
+        Depending on the applicable advertising configuration, your
+        region, and your consent choices, advertising technologies
+        may process device or advertising identifiers, IP address,
+        general device information, interactions with ads, and
+        information about the App's use.
+      </p>
 
-    <h2>9. Contacto</h2>
-    <p>
-      Smart Remote Labs<br>
-      Thilina Sri Menikdiwela Hathurusinghege<br>
-      Aplicación: AruGo para iOS<br>
-      Correo: <a href="mailto:arugo.app@gmail.com">arugo.app@gmail.com</a>
-    </p>
-    <footer>© 2026 Smart Remote Labs. AruGo.</footer>
-  </div>
-</div>
-<script>
-  function showEnglish() {
-    document.getElementById("englishContent").style.display = "block";
-    document.getElementById("spanishContent").style.display = "none";
-    document.getElementById("htmlTag").setAttribute("lang", "en");
-  }
-  function showSpanish() {
-    document.getElementById("englishContent").style.display = "none";
-    document.getElementById("spanishContent").style.display = "block";
-    document.getElementById("htmlTag").setAttribute("lang", "es");
-  }
-  document.addEventListener("DOMContentLoaded", function () {
-    var userLang = navigator.language || navigator.userLanguage || "";
-    if (userLang.toLowerCase().indexOf("es") === 0) showSpanish();
-  });
-</script>
+      <p>
+        The App does not request Apple's App Tracking Transparency
+        (ATT) permission. The current iOS implementation does not
+        call the ATT authorization API, access the Identifier for
+        Advertisers (IDFA), or include an ATT permission prompt.
+      </p>
+
+      <p>
+        Advertising-related consent options, where applicable, are
+        separate from Apple's ATT permission prompt. If the App
+        presents a consent form, you can make the choices offered
+        through that form. You can also review the privacy and
+        advertising settings available on your device.
+      </p>
+
+      <p>
+        Not requesting ATT permission does not, by itself, determine
+        whether an advertising provider collects or uses information
+        for its own purposes. Google's processing is subject to
+        Google's applicable terms and privacy disclosures.
+      </p>
+
+      <p>
+        For more information, see
+        <a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+          Google's Privacy Policy
+        </a>
+        and
+        <a href="https://support.google.com/admob/"
+           target="_blank" rel="noopener noreferrer">
+          Google AdMob Help
+        </a>.
+      </p>
+
+      <h2>5. In-App Purchases</h2>
+
+      <p>
+        The App may offer a one-time in-app purchase to unlock
+        additional features. Purchases are handled by Apple through
+        the App Store using Apple's purchase infrastructure.
+      </p>
+
+      <p>
+        We may use information provided by Apple's StoreKit APIs,
+        such as transaction or entitlement status, to determine
+        whether Pro features should be enabled and to support
+        purchase restoration. We do not collect or store your
+        full payment card number or Apple Account password.
+      </p>
+
+      <p>
+        Apple's processing of purchases is governed by Apple's
+        terms and privacy policy. For purchase history, billing,
+        refunds, and payment methods, please refer to Apple.
+      </p>
+
+      <p>
+        Learn more in
+        <a href="https://www.apple.com/legal/privacy/"
+           target="_blank" rel="noopener noreferrer">
+          Apple's Privacy Policy
+        </a>.
+      </p>
+
+      <h2>6. How We Use Information</h2>
+
+      <p>Information involved in using the App may be used to:</p>
+
+      <ul>
+        <li>Discover compatible TVs and streaming devices.</li>
+        <li>Connect to selected devices and carry out remote-control commands.</li>
+        <li>Save preferences and connection information on your device.</li>
+        <li>Convert a voice request into text and perform the requested search.</li>
+        <li>Enable purchased features and restore eligible purchases.</li>
+        <li>Display and measure advertisements through Google AdMob.</li>
+        <li>Maintain the functionality, security, and reliability of the App and its services.</li>
+      </ul>
+
+      <h2>7. How Information Is Shared</h2>
+
+      <p>
+        We do not sell personal information to third parties in
+        exchange for money. Information may be processed or shared
+        with the following providers when needed for the purposes
+        described in this policy:
+      </p>
+
+      <ul>
+        <li>
+          <strong>Apple:</strong> for speech recognition when you use
+          voice search, App Store transactions, purchase validation,
+          and related operating-system services.
+        </li>
+
+        <li>
+          <strong>Google AdMob and its partners:</strong> for
+          advertising delivery, measurement, fraud prevention,
+          and related advertising purposes.
+        </li>
+
+        <li>
+          <strong>Your selected TV or streaming device:</strong>
+          for local network discovery, connection, and remote-control
+          commands that you initiate.
+        </li>
+      </ul>
+
+      <p>
+        These providers may process information according to their
+        own privacy policies and terms. Their practices are not
+        controlled by this Privacy Policy.
+      </p>
+
+      <h2>8. Data Storage and Retention</h2>
+
+      <p>
+        Certain App preferences and device connection details may
+        be stored locally on your device. You can generally remove
+        locally stored App information by deleting the App, subject
+        to how iOS manages any related data and backups.
+      </p>
+
+      <p>
+        Information processed by Apple, Google AdMob, or other
+        service providers may be retained according to their own
+        policies, settings, and legal obligations.
+      </p>
+
+      <p>
+        We do not maintain our own cloud account for storing your
+        ordinary remote-control history or local TV connection
+        information.
+      </p>
+
+      <h2>9. Data Security</h2>
+
+      <p>
+        We take reasonable steps in designing and maintaining the
+        App to limit information handling to what is needed for
+        its features. No application, device, or method of electronic
+        transmission or storage can be guaranteed to be completely
+        secure.
+      </p>
+
+      <h2>10. Children's Privacy</h2>
+
+      <p>
+        The App is not designed to knowingly collect personal
+        information directly from children. The App does not
+        intentionally operate a service for collecting children's
+        personal information.
+      </p>
+
+      <p>
+        Advertising SDKs and platform services may process certain
+        device or usage information as described in their own
+        policies. Parents and guardians should review the relevant
+        device, App Store, and advertising privacy settings when
+        a child uses the App.
+      </p>
+
+      <h2>11. Your Choices and Rights</h2>
+
+      <p>You can control certain information and features by:</p>
+
+      <ul>
+        <li>
+          Managing local network, microphone, and Speech Recognition
+          permissions in your iOS settings.
+        </li>
+        <li>
+          Choosing whether to use voice search.
+        </li>
+        <li>
+          Managing available advertising and consent settings.
+        </li>
+        <li>
+          Restoring eligible purchases through the App's purchase
+          restoration feature.
+        </li>
+        <li>
+          Deleting the App to remove it and, where applicable,
+          its locally stored data from your device.
+        </li>
+      </ul>
+
+      <p>
+        Depending on where you live, you may have additional privacy
+        rights under applicable law, such as the right to request
+        access to, correction of, or deletion of personal information
+        that a business maintains about you. To make a privacy
+        inquiry, contact us using the details below.
+      </p>
+
+      <h2>12. Third-Party Services</h2>
+
+      <p>
+        The App relies on services and technologies provided by
+        third parties, including Apple Speech Recognition,
+        Apple StoreKit/App Store, and Google AdMob. Their availability
+        and handling of information are subject to their own terms,
+        policies, and settings.
+      </p>
+
+      <p>
+        Relevant policies include:
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://www.apple.com/legal/privacy/"
+             target="_blank" rel="noopener noreferrer">
+            Apple Privacy Policy
+          </a>
+        </li>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank" rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+        </li>
+        <li>
+          <a href="https://support.google.com/admob/"
+             target="_blank" rel="noopener noreferrer">
+            Google AdMob Help
+          </a>
+        </li>
+      </ul>
+
+      <h2>13. Changes to This Privacy Policy</h2>
+
+      <p>
+        We may update this Privacy Policy from time to time to
+        reflect changes to the App, its services, or applicable
+        legal requirements. When we make changes, we will update
+        the effective date at the top of this page. We encourage
+        you to review this page periodically.
+      </p>
+
+      <h2>14. Contact Us</h2>
+
+      <p>
+        If you have questions or requests relating to this Privacy
+        Policy, contact:
+      </p>
+
+      <p>
+        <strong>Smart Remote Labs</strong><br>
+        Email:
+        <a href="mailto:arugo.app@gmail.com">arugo.app@gmail.com</a>
+      </p>
+    </article>
+
+    <!-- SPANISH PRIVACY POLICY -->
+    <article id="policy-es" lang="es" hidden>
+      <p>
+        Smart Remote Labs ("nosotros" o "nuestro") ofrece AruGo:
+        control remoto para Google TV (la "Aplicación"). Esta Política
+        de privacidad explica cómo se puede acceder a la información,
+        procesarla y compartirla cuando utiliza la Aplicación en
+        un dispositivo Apple.
+      </p>
+
+      <p>
+        AruGo es una aplicación de control remoto de terceros.
+        No está afiliada, respaldada ni asociada oficialmente con
+        Google ni con ningún fabricante de televisores.
+      </p>
+
+      <h2>1. Información que tratamos</h2>
+
+      <p>
+        La información relacionada con el uso de la Aplicación
+        depende de las funciones que decida utilizar.
+      </p>
+
+      <ul>
+        <li>
+          <strong>Información del dispositivo y de la red local.</strong>
+          Para descubrir y comunicarse con televisores o dispositivos
+          de streaming compatibles, la Aplicación utiliza su red local.
+          Esto puede incluir la detección de dispositivos, sus
+          direcciones de red, nombres, estado de conexión e información
+          necesaria para establecer o mantener una conexión.
+        </li>
+
+        <li>
+          <strong>Preferencias e información de conexión guardadas.</strong>
+          La Aplicación puede almacenar localmente en su dispositivo
+          información como los dispositivos seleccionados, detalles
+          de conexión y preferencias del usuario para ofrecer las
+          funciones de control remoto.
+        </li>
+
+        <li>
+          <strong>Búsqueda por voz.</strong>
+          Si decide utilizar la búsqueda por voz, la Aplicación
+          procesa su solicitud hablada mediante el framework Speech
+          de Apple y <code>SFSpeechRecognizer</code>. Encontrará más
+          detalles en la sección "Micrófono y búsqueda por voz".
+        </li>
+
+        <li>
+          <strong>Información publicitaria.</strong>
+          La Aplicación utiliza Google AdMob para mostrar anuncios.
+          AdMob y sus tecnologías relacionadas pueden tratar información
+          para mostrar anuncios, medir su rendimiento, prevenir fraudes
+          y realizar actividades relacionadas. Según la configuración
+          aplicable y las opciones de consentimiento, esta información
+          puede incluir identificadores publicitarios, dirección IP,
+          interacciones con la Aplicación e información de diagnóstico
+          o del dispositivo.
+        </li>
+
+        <li>
+          <strong>Información de compras.</strong>
+          Si compra un producto dentro de la Aplicación, Apple procesa
+          la transacción mediante el App Store. La Aplicación puede
+          recibir información sobre la transacción o los derechos
+          de compra necesaria para reconocer la compra y activar
+          las funciones correspondientes. No recibimos los datos
+          completos de su tarjeta de pago a través de la Aplicación.
+        </li>
+      </ul>
+
+      <h2>2. Acceso a la red local y control del televisor</h2>
+
+      <p>
+        AruGo necesita acceso a la red local para descubrir dispositivos
+        compatibles y enviar comandos de control remoto. Por lo general,
+        su dispositivo Apple y el televisor o dispositivo de streaming
+        deben estar conectados a la misma red local para que estas
+        funciones funcionen.
+      </p>
+
+      <p>
+        La información utilizada para encontrar, conectar y controlar
+        el dispositivo seleccionado se emplea para proporcionar las
+        funciones de la Aplicación. La comunicación por la red local
+        es distinta del envío de información a un servicio por Internet.
+      </p>
+
+      <p>
+        No operamos un servicio en la nube necesario para transmitir
+        los comandos habituales del control remoto. Sin embargo,
+        los servicios de terceros utilizados por la Aplicación,
+        como los servicios publicitarios o el reconocimiento de voz
+        de Apple, pueden tratar información según se describe en
+        esta política.
+      </p>
+
+      <h2>3. Micrófono y búsqueda por voz</h2>
+
+      <p>
+        La búsqueda por voz es opcional. Cuando utiliza esta función,
+        la Aplicación solicita permiso para acceder al micrófono
+        y al servicio de reconocimiento de voz de Apple.
+      </p>
+
+      <p>
+        La Aplicación utiliza el framework Speech de Apple y
+        <code>SFSpeechRecognizer</code> para convertir su solicitud
+        hablada en texto. Según el dispositivo, el idioma, la
+        disponibilidad del servicio y los ajustes, el reconocimiento
+        de voz puede procesarse en el dispositivo o en los servidores
+        de Apple. La Aplicación no exige que el reconocimiento de
+        voz se realice exclusivamente en el dispositivo ni opera
+        su propio servidor de reconocimiento de voz.
+      </p>
+
+      <p>
+        El texto reconocido se utiliza para realizar la búsqueda
+        por voz que ha solicitado. El tratamiento del habla y de
+        la información relacionada por parte de Apple está sujeto
+        a sus propias políticas y prácticas. Para obtener más
+        información, consulte la
+        <a href="https://www.apple.com/legal/privacy/"
+           target="_blank" rel="noopener noreferrer">
+          Política de privacidad de Apple
+        </a>
+        y la información que Apple proporciona al conceder el
+        permiso de reconocimiento de voz.
+      </p>
+
+      <p>
+        Puede rechazar o revocar los permisos de micrófono y
+        reconocimiento de voz en los ajustes de su dispositivo.
+        Si lo hace, es posible que la búsqueda por voz no esté
+        disponible, aunque otras funciones de la Aplicación
+        pueden seguir funcionando.
+      </p>
+
+      <h2>4. Publicidad y seguimiento</h2>
+
+      <p>
+        La Aplicación utiliza Google AdMob para mostrar anuncios.
+        Google y sus socios publicitarios pueden utilizar información
+        recopilada mediante el SDK publicitario para mostrar anuncios,
+        limitar la repetición de anuncios, medir su rendimiento,
+        prevenir fraudes y realizar otras actividades publicitarias
+        relacionadas.
+      </p>
+
+      <p>
+        Según la configuración publicitaria aplicable, su región
+        y sus opciones de consentimiento, las tecnologías publicitarias
+        pueden tratar identificadores del dispositivo o publicitarios,
+        dirección IP, información general del dispositivo, interacciones
+        con anuncios e información sobre el uso de la Aplicación.
+      </p>
+
+      <p>
+        La Aplicación no solicita el permiso de Transparencia en el
+        Seguimiento de Aplicaciones (ATT) de Apple. La implementación
+        actual de iOS no llama a la API de autorización ATT, no accede
+        al Identificador para Anunciantes (IDFA) ni incluye una
+        solicitud de permiso ATT.
+      </p>
+
+      <p>
+        Las opciones de consentimiento relacionadas con la publicidad,
+        cuando corresponda, son independientes del aviso de permiso
+        ATT de Apple. Si la Aplicación muestra un formulario de
+        consentimiento, puede elegir entre las opciones que ofrece.
+        También puede revisar los ajustes de privacidad y publicidad
+        disponibles en su dispositivo.
+      </p>
+
+      <p>
+        No solicitar el permiso ATT no determina por sí solo si un
+        proveedor publicitario recopila o utiliza información para
+        sus propios fines. El tratamiento de Google está sujeto a
+        sus condiciones y avisos de privacidad aplicables.
+      </p>
+
+      <p>
+        Para obtener más información, consulte la
+        <a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+          Política de privacidad de Google
+        </a>
+        y la
+        <a href="https://support.google.com/admob/"
+           target="_blank" rel="noopener noreferrer">
+          Ayuda de Google AdMob
+        </a>.
+      </p>
+
+      <h2>5. Compras dentro de la Aplicación</h2>
+
+      <p>
+        La Aplicación puede ofrecer una compra única dentro de la
+        aplicación para desbloquear funciones adicionales. Apple
+        gestiona las compras a través del App Store mediante su
+        infraestructura de compras.
+      </p>
+
+      <p>
+        Podemos utilizar información proporcionada por las API
+        StoreKit de Apple, como el estado de la transacción o de
+        los derechos de compra, para determinar si deben activarse
+        las funciones Pro y facilitar la restauración de compras.
+        No recopilamos ni almacenamos el número completo de su
+        tarjeta de pago ni la contraseña de su cuenta de Apple.
+      </p>
+
+      <p>
+        El tratamiento de las compras por parte de Apple se rige
+        por sus condiciones y su política de privacidad. Para
+        consultar el historial de compras, la facturación, los
+        reembolsos y los métodos de pago, póngase en contacto
+        con Apple.
+      </p>
+
+      <p>
+        Consulte la
+        <a href="https://www.apple.com/legal/privacy/"
+           target="_blank" rel="noopener noreferrer">
+          Política de privacidad de Apple
+        </a>
+        para obtener más información.
+      </p>
+
+      <h2>6. Cómo utilizamos la información</h2>
+
+      <p>La información relacionada con el uso de la Aplicación puede utilizarse para:</p>
+
+      <ul>
+        <li>Descubrir televisores y dispositivos de streaming compatibles.</li>
+        <li>Conectarse a los dispositivos seleccionados y ejecutar comandos de control remoto.</li>
+        <li>Guardar preferencias e información de conexión en su dispositivo.</li>
+        <li>Convertir una solicitud de voz en texto y realizar la búsqueda solicitada.</li>
+        <li>Activar funciones compradas y restaurar compras que cumplan los requisitos.</li>
+        <li>Mostrar y medir anuncios mediante Google AdMob.</li>
+        <li>Mantener la funcionalidad, seguridad y fiabilidad de la Aplicación y sus servicios.</li>
+      </ul>
+
+      <h2>7. Cómo se comparte la información</h2>
+
+      <p>
+        No vendemos información personal a terceros a cambio de dinero.
+        La información puede ser tratada o compartida con los siguientes
+        proveedores cuando sea necesario para los fines descritos
+        en esta política:
+      </p>
+
+      <ul>
+        <li>
+          <strong>Apple:</strong> para el reconocimiento de voz
+          cuando utiliza la búsqueda por voz, las transacciones del
+          App Store, la validación de compras y los servicios
+          relacionados del sistema operativo.
+        </li>
+
+        <li>
+          <strong>Google AdMob y sus socios:</strong> para mostrar
+          anuncios, medir su rendimiento, prevenir fraudes y realizar
+          actividades publicitarias relacionadas.
+        </li>
+
+        <li>
+          <strong>El televisor o dispositivo de streaming seleccionado:</strong>
+          para detectar dispositivos en la red local, establecer
+          conexiones y ejecutar los comandos de control remoto
+          que usted inicia.
+        </li>
+      </ul>
+
+      <p>
+        Estos proveedores pueden tratar información de acuerdo con
+        sus propias políticas de privacidad y condiciones. Sus
+        prácticas no están controladas por esta Política de privacidad.
+      </p>
+
+      <h2>8. Almacenamiento y conservación de datos</h2>
+
+      <p>
+        Algunas preferencias y ciertos detalles de conexión pueden
+        almacenarse localmente en su dispositivo. Por lo general,
+        puede eliminar la información local de la Aplicación
+        desinstalándola, teniendo en cuenta cómo iOS gestiona
+        los datos y las copias de seguridad relacionadas.
+      </p>
+
+      <p>
+        La información tratada por Apple, Google AdMob u otros
+        proveedores de servicios puede conservarse de acuerdo
+        con sus propias políticas, ajustes y obligaciones legales.
+      </p>
+
+      <p>
+        No mantenemos una cuenta propia en la nube para almacenar
+        el historial habitual del control remoto ni la información
+        local de conexión con el televisor.
+      </p>
+
+      <h2>9. Seguridad de los datos</h2>
+
+      <p>
+        Tomamos medidas razonables al diseñar y mantener la
+        Aplicación para limitar el tratamiento de información
+        a lo necesario para sus funciones. Ninguna aplicación,
+        dispositivo ni método de transmisión o almacenamiento
+        electrónico puede garantizar una seguridad absoluta.
+      </p>
+
+      <h2>10. Privacidad de los menores</h2>
+
+      <p>
+        La Aplicación no está diseñada para recopilar deliberadamente
+        información personal directamente de menores. No operamos
+        intencionadamente un servicio destinado a recopilar
+        información personal de menores.
+      </p>
+
+      <p>
+        Los SDK publicitarios y los servicios de la plataforma
+        pueden tratar cierta información del dispositivo o de uso
+        según se describe en sus propias políticas. Se recomienda
+        a padres y tutores revisar los ajustes de privacidad del
+        dispositivo, del App Store y de la publicidad cuando
+        un menor utilice la Aplicación.
+      </p>
+
+      <h2>11. Sus opciones y derechos</h2>
+
+      <p>Puede controlar cierta información y algunas funciones mediante:</p>
+
+      <ul>
+        <li>
+          La gestión de los permisos de red local, micrófono y
+          reconocimiento de voz en los ajustes de iOS.
+        </li>
+        <li>La decisión de utilizar o no la búsqueda por voz.</li>
+        <li>La gestión de los ajustes publicitarios y de consentimiento disponibles.</li>
+        <li>
+          La restauración de compras que cumplan los requisitos
+          mediante la función de restauración de compras de la Aplicación.
+        </li>
+        <li>
+          La eliminación de la Aplicación para quitarla y, cuando
+          corresponda, eliminar sus datos almacenados localmente
+          del dispositivo.
+        </li>
+      </ul>
+
+      <p>
+        Según su lugar de residencia, puede tener derechos adicionales
+        en virtud de la legislación aplicable, como solicitar acceso,
+        corrección o eliminación de la información personal que
+        una empresa mantenga sobre usted. Para realizar una consulta
+        sobre privacidad, póngase en contacto con nosotros mediante
+        los datos que aparecen a continuación.
+      </p>
+
+      <h2>12. Servicios de terceros</h2>
+
+      <p>
+        La Aplicación utiliza servicios y tecnologías de terceros,
+        incluidos el reconocimiento de voz de Apple, Apple
+        StoreKit/App Store y Google AdMob. Su disponibilidad y
+        tratamiento de la información están sujetos a sus propias
+        condiciones, políticas y ajustes.
+      </p>
+
+      <p>Las políticas pertinentes incluyen:</p>
+
+      <ul>
+        <li>
+          <a href="https://www.apple.com/legal/privacy/"
+             target="_blank" rel="noopener noreferrer">
+            Política de privacidad de Apple
+          </a>
+        </li>
+        <li>
+          <a href="https://policies.google.com/privacy"
+             target="_blank" rel="noopener noreferrer">
+            Política de privacidad de Google
+          </a>
+        </li>
+        <li>
+          <a href="https://support.google.com/admob/"
+             target="_blank" rel="noopener noreferrer">
+            Ayuda de Google AdMob
+          </a>
+        </li>
+      </ul>
+
+      <h2>13. Cambios en esta Política de privacidad</h2>
+
+      <p>
+        Podemos actualizar esta Política de privacidad periódicamente
+        para reflejar cambios en la Aplicación, sus servicios o
+        los requisitos legales aplicables. Cuando realicemos cambios,
+        actualizaremos la fecha de vigencia al principio de esta
+        página. Le recomendamos revisar esta página periódicamente.
+      </p>
+
+      <h2>14. Contacto</h2>
+
+      <p>
+        Si tiene preguntas o solicitudes relacionadas con esta
+        Política de privacidad, puede ponerse en contacto con:
+      </p>
+
+      <p>
+        <strong>Smart Remote Labs</strong><br>
+        Correo electrónico:
+        <a href="mailto:arugo.app@gmail.com">arugo.app@gmail.com</a>
+      </p>
+    </article>
+
+    <footer>
+      <p id="footer-text">
+        This Privacy Policy applies to the iOS version of AruGo.
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    function setLanguage(language) {
+      const isSpanish = language === "es";
+
+      document.documentElement.lang = isSpanish ? "es" : "en";
+
+      document.getElementById("policy-en").hidden = isSpanish;
+      document.getElementById("policy-es").hidden = !isSpanish;
+
+      document.getElementById("english-button")
+        .setAttribute("aria-pressed", String(!isSpanish));
+
+      document.getElementById("spanish-button")
+        .setAttribute("aria-pressed", String(isSpanish));
+
+      document.getElementById("page-title").textContent =
+        isSpanish ? "Política de privacidad" : "Privacy Policy";
+
+      document.getElementById("page-subtitle").textContent =
+        isSpanish
+          ? "AruGo: control remoto para Google TV"
+          : "AruGo: TV remote for Google TV";
+
+      document.getElementById("effective-label").textContent =
+        isSpanish ? "Fecha de vigencia:" : "Effective date:";
+
+      document.getElementById("footer-text").textContent =
+        isSpanish
+          ? "Esta Política de privacidad se aplica a la versión de AruGo para iOS."
+          : "This Privacy Policy applies to the iOS version of AruGo.";
+    }
+
+    (function initializeLanguage() {
+      const browserLanguage =
+        (navigator.language || "").toLowerCase();
+
+      setLanguage(browserLanguage.startsWith("es") ? "es" : "en");
+    })();
+  </script>
 </body>
 </html>
